@@ -1,0 +1,80 @@
+# Composer dependencies
+/vendor/
+composer.lock
+
+# Environment configuration (contains sensitive data like DB passwords)
+.env
+.env.*
+config/config.local.php
+
+# Logs
+*.log
+logs/
+error_log
+
+# Database files (if any local DB files are created)
+*.sqlite
+*.sqlite-journal
+database/*.sqlite
+
+# IDE and editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# PHPUnit cache
+.phpunit.result.cache
+.phpunit.cache/
+
+# System pictures (optional - only if you don't want images in repo)
+# systempictures/*.jpg
+# systempictures/*.png
+
+# Node modules (if any)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Project specific
+/.project
+/.settings
+/build
+
+# Environment variables
+.env
+.env.*
+!/.env.example
+
+# Composer
+/vendor/
+composer.lock
+
+# Logs
+*.log
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db

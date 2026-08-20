@@ -1,0 +1,12 @@
+# Optional: enables pretty REST paths such as /api/employees/5
+# Requires Apache mod_rewrite and "AllowOverride All" for this directory.
+# The app works fully without this via employees.php?id=5 style URLs,
+# which is what assets/js/*.js uses by default.
+
+RewriteEngine On
+
+RewriteRule ^employees/([0-9]+)/?$ employees.php?id=$1 [QSA,L]
+RewriteRule ^employees/?$ employees.php [QSA,L]
+
+RewriteRule ^departments/([0-9]+)/?$ departments.php?id=$1 [QSA,L]
+RewriteRule ^departments/?$ departments.php [QSA,L]
